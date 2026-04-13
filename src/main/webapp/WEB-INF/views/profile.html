@@ -9,7 +9,9 @@
 Do sai lệch giữa tên thuộc tính name="restaurantName" trong HTML
 và thuộc tính private String name trong Java dẫn đến Spring không tìm
 được hàm setName() để gán giá trị-->
-<!---->
+<!--Lỗi checkbox Active:
+thuộc tính value="Mở cửa" là kiểu String
+không khớp với kiểu dữ liệu boolean-->
 <form th:action="@{/merchant/update-profile}" th:object="${profile}" method="POST">
     <label>Tên cửa hàng:</label>
     <input type="text" th:field="*{name}" />
